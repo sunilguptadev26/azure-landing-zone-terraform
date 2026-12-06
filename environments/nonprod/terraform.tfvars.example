@@ -1,0 +1,3 @@
+﻿environment        = "nonprod"
+location           = "Central India"
+vnet_address_space = ["10.10.0.0/16"]
